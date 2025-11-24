@@ -136,7 +136,7 @@ The app does not use any encryption beyond standard HTTPS for potential future w
 
 -----
 
-[Portfolio](https://fluhartyml.github.io) • [GitHub](https://github.com/fluhartyml) • [Email](mailto:michael@fluharty.com) • [EULA](https://github.com/fluhartyml/fluhartyml.github.io/wiki/EULA-End-User-License-Agreement)
+[Portfolio](https://fluharty.me) • [GitHub](https://github.com/fluhartyml) • [Email](mailto:michael@fluharty.com) • [EULA](https://github.com/fluhartyml/fluhartyml.github.io/wiki/EULA-End-User-License-Agreement)
 
 Licensed under GPL v3 - Share and share alike with attribution required
 

@@ -91,7 +91,7 @@ The app does not collect data from anyone, including children under 13. The app 
 Questions about privacy?
 - **Email**: michael@fluharty.com
 - **GitHub**: https://github.com/fluhartyml/Snap-ScanKeeper
-- **Website**: https://fluhartyml.github.io
+- **Website**: https://fluharty.me
 
 ## Updates
 
@@ -101,7 +101,7 @@ We may update this privacy policy from time to time. Check the full policy at ht
 
 -----
 
-[Portfolio](https://fluhartyml.github.io) • [GitHub](https://github.com/fluhartyml) • [Email](mailto:michael@fluharty.com) • [EULA](https://github.com/fluhartyml/fluhartyml.github.io/wiki/EULA-End-User-License-Agreement)
+[Portfolio](https://fluharty.me) • [GitHub](https://github.com/fluhartyml) • [Email](mailto:michael@fluharty.com) • [EULA](https://github.com/fluhartyml/fluhartyml.github.io/wiki/EULA-End-User-License-Agreement)
 
 Licensed under GPL v3 - Share and share alike with attribution required
 
