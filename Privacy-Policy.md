@@ -98,3 +98,11 @@ Questions about privacy?
 Privacy Policy last updated: **November 24, 2025**
 
 We may update this privacy policy from time to time. Check the full policy at https://fluharty.me/snap-scan-keeper-privacy for the latest version.
+
+-----
+
+[Portfolio](https://fluhartyml.github.io) • [GitHub](https://github.com/fluhartyml) • [Email](mailto:fluhartyml@gmail.com) • [EULA](https://github.com/fluhartyml/fluhartyml.github.io/wiki/EULA-End-User-License-Agreement)
+
+Licensed under GPL v3 - Share and share alike with attribution required
+
+-----

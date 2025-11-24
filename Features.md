@@ -181,3 +181,11 @@ Complete feature list for Snap & Scan Keeper.
 - **No Complexity**: Simple, intuitive interface
 - **No Upsells**: All features included
 - **Respect**: No dark patterns or tricks
+
+-----
+
+[Portfolio](https://fluhartyml.github.io) • [GitHub](https://github.com/fluhartyml) • [Email](mailto:fluhartyml@gmail.com) • [EULA](https://github.com/fluhartyml/fluhartyml.github.io/wiki/EULA-End-User-License-Agreement)
+
+Licensed under GPL v3 - Share and share alike with attribution required
+
+-----

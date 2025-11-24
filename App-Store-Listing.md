@@ -133,3 +133,11 @@ No demo account needed - all features work immediately.
 **Does your app use encryption?** NO
 
 The app does not use any encryption beyond standard HTTPS for potential future web requests (none currently implemented). All functionality is local to the device.
+
+-----
+
+[Portfolio](https://fluhartyml.github.io) • [GitHub](https://github.com/fluhartyml) • [Email](mailto:fluhartyml@gmail.com) • [EULA](https://github.com/fluhartyml/fluhartyml.github.io/wiki/EULA-End-User-License-Agreement)
+
+Licensed under GPL v3 - Share and share alike with attribution required
+
+-----
