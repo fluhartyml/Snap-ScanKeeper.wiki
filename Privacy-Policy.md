@@ -7,7 +7,7 @@ Snap & Scan Keeper is built with privacy as a core principle. **We do not collec
 ## Full Privacy Policy
 
 Read our complete privacy policy at:
-**https://fluhartyml.github.io/snap-scan-keeper-privacy**
+**https://fluharty.me/snap-scan-keeper-privacy**
 
 ## Quick Summary
 
@@ -97,4 +97,4 @@ Questions about privacy?
 
 Privacy Policy last updated: **November 24, 2025**
 
-We may update this privacy policy from time to time. Check the full policy at https://fluhartyml.github.io/snap-scan-keeper-privacy for the latest version.
+We may update this privacy policy from time to time. Check the full policy at https://fluharty.me/snap-scan-keeper-privacy for the latest version.

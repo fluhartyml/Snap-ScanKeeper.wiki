@@ -116,7 +116,7 @@ No demo account needed - all features work immediately.
 
 ## URLs
 
-- **Privacy Policy**: https://fluhartyml.github.io/snap-scan-keeper-privacy
+- **Privacy Policy**: https://fluharty.me/snap-scan-keeper-privacy
 - **Support URL**: https://github.com/fluhartyml/Snap-ScanKeeper
 - **Support Email**: fluhartyml@gmail.com
 
