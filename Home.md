@@ -55,12 +55,12 @@ Snap & Scan Keeper is a Swift-based iOS application that uses VisionKit to scan 
 
 For issues, questions, or feature requests:
 - Open an issue on [GitHub](https://github.com/fluhartyml/Snap-ScanKeeper/issues)
-- Email: [fluhartyml@gmail.com](mailto:fluhartyml@gmail.com)
+- Email: [michael@fluharty.com](mailto:michael@fluharty.com)
 - Visit: [Portfolio Website](https://fluhartyml.github.io)
 
 -----
 
-[Portfolio](https://fluhartyml.github.io) • [GitHub](https://github.com/fluhartyml) • [Email](mailto:fluhartyml@gmail.com) • [EULA](https://github.com/fluhartyml/fluhartyml.github.io/wiki/EULA-End-User-License-Agreement)
+[Portfolio](https://fluhartyml.github.io) • [GitHub](https://github.com/fluhartyml) • [Email](mailto:michael@fluharty.com) • [EULA](https://github.com/fluhartyml/fluhartyml.github.io/wiki/EULA-End-User-License-Agreement)
 
 Licensed under GPL v3 - Share and share alike with attribution required
 
